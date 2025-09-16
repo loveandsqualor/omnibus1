@@ -1,0 +1,63 @@
+@page "/crm/contacts/add"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject NavigationManager NavigationManager
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Add Contact</PageTitle>
+
+<h1>Add Contact</h1>
+
+<EditForm Model="@contact" OnValidSubmit="@HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label for="firstName" class="form-label">First Name</label>
+        <InputText id="firstName" @bind-Value="contact.FirstName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="lastName" class="form-label">Last Name</label>
+        <InputText id="lastName" @bind-Value="contact.LastName" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <InputText id="email" @bind-Value="contact.Email" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="phone" class="form-label">Phone</label>
+        <InputText id="phone" @bind-Value="contact.Phone" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="company" class="form-label">Company</label>
+        <InputSelect id="company" @bind-Value="contact.CompanyId" class="form-select">
+            <option value="">Select a company</option>
+            @foreach (var company in companies)
+            {
+                <option value="@company.Id">@company.Name</option>
+            }
+        </InputSelect>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a href="/crm/contacts" class="btn btn-secondary">Cancel</a>
+</EditForm>
+
+@code {
+    private Contact contact = new();
+    private List<Company> companies = new();
+
+    protected override void OnInitialized()
+    {
+        companies = DbContext.Companies.FindAll().ToList();
+    }
+
+    private void HandleValidSubmit()
+    {
+        DbContext.Contacts.Insert(contact);
+        NavigationManager.NavigateTo("/crm/contacts");
+    }
+}

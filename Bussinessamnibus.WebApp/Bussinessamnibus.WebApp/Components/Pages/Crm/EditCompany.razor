@@ -1,0 +1,57 @@
+@page "/crm/companies/edit/{Id:int}"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject NavigationManager NavigationManager
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Edit Company</PageTitle>
+
+<h1>Edit Company</h1>
+
+@if (company != null)
+{
+    <EditForm Model="@company" OnValidSubmit="@HandleValidSubmit">
+        <DataAnnotationsValidator />
+        <ValidationSummary />
+
+        <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <InputText id="name" @bind-Value="company.Name" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label for="phone" class="form-label">Phone</label>
+            <InputText id="phone" @bind-Value="company.Phone" class="form-control" />
+        </div>
+
+        <div class="mb-3">
+            <label for="website" class="form-label">Website</label>
+            <InputText id="website" @bind-Value="company.Website" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a href="/crm/companies" class="btn btn-secondary">Cancel</a>
+    </EditForm>
+}
+else
+{
+    <p>Company not found.</p>
+}
+
+
+@code {
+    [Parameter]
+    public int Id { get; set; }
+
+    private Company company;
+
+    protected override void OnInitialized()
+    {
+        company = DbContext.Companies.FindById(Id);
+    }
+
+    private void HandleValidSubmit()
+    {
+        DbContext.Companies.Update(company);
+        NavigationManager.NavigateTo("/crm/companies");
+    }
+}

@@ -1,0 +1,44 @@
+@page "/crm/contacts"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Contacts</PageTitle>
+
+<h1>Contacts</h1>
+
+<a href="/crm/contacts/add" class="btn btn-primary mb-3">Add Contact</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Company</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var contact in contacts)
+        {
+            <tr>
+                <td>@contact.FirstName @contact.LastName</td>
+                <td>@contact.Email</td>
+                <td>@contact.Phone</td>
+                <td>@contact.Company?.Name</td>
+                <td>
+                    <a href="/crm/contacts/edit/@contact.Id" class="btn btn-sm btn-primary">Edit</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Contact> contacts = new();
+
+    protected override void OnInitialized()
+    {
+        contacts = DbContext.Contacts.Include(c => c.Company).FindAll().ToList();
+    }
+}

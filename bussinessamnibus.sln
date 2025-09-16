@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Bussinessamnibus.WebApp", "Bussinessamnibus.WebApp", "{B7524A64-E8B1-473A-8215-E4BF8496E2F3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bussinessamnibus.WebApp", "Bussinessamnibus.WebApp\Bussinessamnibus.WebApp\Bussinessamnibus.WebApp.csproj", "{76A42E56-937C-4C3D-B31D-1E29A48E331D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bussinessamnibus.WebApp.Client", "Bussinessamnibus.WebApp\Bussinessamnibus.WebApp.Client\Bussinessamnibus.WebApp.Client.csproj", "{F8422418-127E-4E4C-BB55-BCA3486556D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{76A42E56-937C-4C3D-B31D-1E29A48E331D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76A42E56-937C-4C3D-B31D-1E29A48E331D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76A42E56-937C-4C3D-B31D-1E29A48E331D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76A42E56-937C-4C3D-B31D-1E29A48E331D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8422418-127E-4E4C-BB55-BCA3486556D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8422418-127E-4E4C-BB55-BCA3486556D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8422418-127E-4E4C-BB55-BCA3486556D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8422418-127E-4E4C-BB55-BCA3486556D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{76A42E56-937C-4C3D-B31D-1E29A48E331D} = {B7524A64-E8B1-473A-8215-E4BF8496E2F3}
+		{F8422418-127E-4E4C-BB55-BCA3486556D1} = {B7524A64-E8B1-473A-8215-E4BF8496E2F3}
+	EndGlobalSection
+EndGlobal

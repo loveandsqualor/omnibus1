@@ -1,0 +1,41 @@
+@page "/crm/companies/add"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject NavigationManager NavigationManager
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Add Company</PageTitle>
+
+<h1>Add Company</h1>
+
+<EditForm Model="@company" OnValidSubmit="@HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <InputText id="name" @bind-Value="company.Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="phone" class="form-label">Phone</label>
+        <InputText id="phone" @bind-Value="company.Phone" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="website" class="form-label">Website</label>
+        <InputText id="website" @bind-Value="company.Website" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <a href="/crm/companies" class="btn btn-secondary">Cancel</a>
+</EditForm>
+
+@code {
+    private Company company = new();
+
+    private void HandleValidSubmit()
+    {
+        DbContext.Companies.Insert(company);
+        NavigationManager.NavigateTo("/crm/companies");
+    }
+}

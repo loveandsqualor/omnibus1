@@ -1,0 +1,42 @@
+@page "/accounting/chart-of-accounts"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Chart of Accounts</PageTitle>
+
+<h1>Chart of Accounts</h1>
+
+<a href="/accounting/chart-of-accounts/add" class="btn btn-primary mb-3">Add Account</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Type</th>
+            <th>Balance</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in accounts)
+        {
+            <tr>
+                <td>@account.Name</td>
+                <td>@account.Type</td>
+                <td>@account.Balance.ToString("C")</td>
+                <td>
+                    <a href="/accounting/chart-of-accounts/edit/@account.Id" class="btn btn-sm btn-primary">Edit</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Account> accounts = new();
+
+    protected override void OnInitialized()
+    {
+        accounts = DbContext.Accounts.FindAll().ToList();
+    }
+}

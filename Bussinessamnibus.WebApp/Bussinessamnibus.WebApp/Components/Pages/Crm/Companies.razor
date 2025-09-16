@@ -1,0 +1,42 @@
+@page "/crm/companies"
+@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@using Bussinessamnibus.WebApp.Data.Models
+
+<PageTitle>Companies</PageTitle>
+
+<h1>Companies</h1>
+
+<a href="/crm/companies/add" class="btn btn-primary mb-3">Add Company</a>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Website</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var company in companies)
+        {
+            <tr>
+                <td>@company.Name</td>
+                <td>@company.Phone</td>
+                <td>@company.Website</td>
+                <td>
+                    <a href="/crm/companies/edit/@company.Id" class="btn btn-sm btn-primary">Edit</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@code {
+    private List<Company> companies = new();
+
+    protected override void OnInitialized()
+    {
+        companies = DbContext.Companies.FindAll().ToList();
+    }
+}
