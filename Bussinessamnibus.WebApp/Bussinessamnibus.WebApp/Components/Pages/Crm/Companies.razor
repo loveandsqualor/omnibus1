@@ -40,4 +40,15 @@
     {
         companies = await DbContext.Companies.ToListAsync();
     }
+
+    private async Task DeleteCompany(int id)
+    {
+        var companyToDelete = await DbContext.Companies.FindAsync(id);
+        if (companyToDelete != null)
+        {
+            DbContext.Companies.Remove(companyToDelete);
+            await DbContext.SaveChangesAsync();
+            companies.Remove(companyToDelete);
+        }
+    }
 }
