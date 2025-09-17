@@ -13,6 +13,8 @@ COPY ["bussinessamnibus.sln", "."]
 COPY ["Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.csproj", "Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/"]
 COPY ["Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj", "Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/"]
 RUN dotnet restore "bussinessamnibus.sln"
+RUN dotnet tool install --global dotnet-ef
+ENV PATH="$PATH:/root/.dotnet/tools"
 COPY . .
 WORKDIR "/src/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp"
 RUN dotnet build "Bussinessamnibus.WebApp.csproj" -c $BUILD_CONFIGURATION -o /app/build
@@ -21,7 +23,7 @@ FROM build AS publish
 ARG BUILD_CONFIGURATION=Release
 RUN dotnet publish "/src/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.csproj" -c $BUILD_CONFIGURATION -o /app/publish /p:UseAppHost=false
 
-FROM base AS final
+FROM build AS final
 WORKDIR /app
 COPY --from=publish /app/publish .
 ENTRYPOINT ["dotnet", "Bussinessamnibus.WebApp.dll"]

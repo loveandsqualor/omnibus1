@@ -2,6 +2,7 @@ using Bussinessamnibus.WebApp.Client.Pages;
 using Bussinessamnibus.WebApp.Components;
 using Bussinessamnibus.WebApp.Data;
 using Bussinessamnibus.WebApp.Hubs;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,7 +11,9 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents()
     .AddInteractiveWebAssemblyComponents();
 
-builder.Services.AddScoped<LiteDbContext>();
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+
 builder.Services.AddSignalR();
 
 var app = builder.Build();

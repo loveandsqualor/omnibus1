@@ -1,7 +1,8 @@
 @page "/accounting/chart-of-accounts/edit/{Id:int}"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Edit Account</PageTitle>
 
@@ -50,14 +51,15 @@ else
 
     private Account account;
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        account = DbContext.Accounts.FindById(Id);
+        account = await DbContext.Accounts.FindAsync(Id);
     }
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
         DbContext.Accounts.Update(account);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/accounting/chart-of-accounts");
     }
 }

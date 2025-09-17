@@ -1,6 +1,7 @@
 @page "/accounting/chart-of-accounts"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Chart of Accounts</PageTitle>
 
@@ -35,8 +36,8 @@
 @code {
     private List<Account> accounts = new();
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        accounts = DbContext.Accounts.FindAll().ToList();
+        accounts = await DbContext.Accounts.ToListAsync();
     }
 }

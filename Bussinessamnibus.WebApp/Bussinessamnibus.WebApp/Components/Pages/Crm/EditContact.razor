@@ -1,7 +1,8 @@
 @page "/crm/contacts/edit/{Id:int}"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Edit Contact</PageTitle>
 
@@ -60,15 +61,16 @@ else
     private Contact contact;
     private List<Company> companies = new();
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        contact = DbContext.Contacts.FindById(Id);
-        companies = DbContext.Companies.FindAll().ToList();
+        contact = await DbContext.Contacts.FindAsync(Id);
+        companies = await DbContext.Companies.ToListAsync();
     }
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
         DbContext.Contacts.Update(contact);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/crm/contacts");
     }
 }

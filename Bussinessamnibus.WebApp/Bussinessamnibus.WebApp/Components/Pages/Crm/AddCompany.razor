@@ -1,5 +1,5 @@
 @page "/crm/companies/add"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
 
@@ -33,9 +33,10 @@
 @code {
     private Company company = new();
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
-        DbContext.Companies.Insert(company);
+        DbContext.Companies.Add(company);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/crm/companies");
     }
 }

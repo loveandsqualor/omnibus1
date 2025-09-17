@@ -1,6 +1,7 @@
 @page "/crm/contacts"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Contacts</PageTitle>
 
@@ -37,8 +38,8 @@
 @code {
     private List<Contact> contacts = new();
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        contacts = DbContext.Contacts.Include(c => c.Company).FindAll().ToList();
+        contacts = await DbContext.Contacts.Include(c => c.Company).ToListAsync();
     }
 }

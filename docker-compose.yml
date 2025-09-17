@@ -1,0 +1,313 @@
+version: '3.8'
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8080"
+    networks:
+      - omnibus-network
+    depends_on:
+      - bussinessamnibus-webapp-db
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=bussinessamnibus-webapp-db;Port=5432;Database=bussinessamnibus_db;Username=bussinessamnibus_user;Password=your_strong_password
+      - ASPNETCORE_ENVIRONMENT=Development
+
+  bussinessamnibus-webapp-db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: bussinessamnibus_db
+      POSTGRES_USER: bussinessamnibus_user
+      POSTGRES_PASSWORD: your_strong_password
+    volumes:
+      - bussinessamnibus-webapp-db-data:/var/lib/postgresql/data
+    networks:
+      - omnibus-network
+
+  # ERPNext
+  erpnext:
+    image: frappe/erpnext:v15.23.0
+    deploy:
+      restart_policy:
+        condition: on-failure
+    ports:
+      - "8082:8080"
+    volumes:
+      - erpnext-sites:/home/frappe/frappe-bench/sites
+      - erpnext-assets:/home/frappe/frappe-bench/sites/assets
+    networks:
+      - omnibus-network
+
+  configurator:
+    image: frappe/erpnext:v15.23.0
+    deploy:
+      restart_policy:
+        condition: on-failure
+    entrypoint:
+      - "bash"
+      - "-c"
+      - |
+        ls -1 apps > sites/apps.txt
+        bench set-config -g db_host $$DB_HOST
+        bench set-config -g redis_cache $$REDIS_CACHE
+        bench set-config -g redis_queue $$REDIS_QUEUE
+        bench set-config -g redis_socketio $$REDIS_SOCKETIO
+    environment:
+      - DB_HOST=erpnext-db
+      - REDIS_CACHE=erpnext-redis-cache:6379
+      - REDIS_QUEUE=erpnext-redis-queue:6379
+      - REDIS_SOCKETIO=erpnext-redis-socketio:6379
+    volumes:
+      - erpnext-sites:/home/frappe/frappe-bench/sites
+      - erpnext-assets:/home/frappe/frappe-bench/sites/assets
+    networks:
+      - omnibus-network
+
+  create-site:
+    image: frappe/erpnext:v15.23.0
+    deploy:
+      restart_policy:
+        condition: on-failure
+    volumes:
+      - erpnext-sites:/home/frappe/frappe-bench/sites
+      - erpnext-assets:/home/frappe/frappe-bench/sites/assets
+    entrypoint:
+      - "bash"
+      - "-c"
+      - |
+        # wait for database to be ready
+        wait-for-it -t 0 erpnext-db:3306
+        # create a new site
+        bench new-site --no-mariadb-socket --admin-password=admin --db-root-password=admin --install-app erpnext --set-default frontend
+    networks:
+      - omnibus-network
+
+  erpnext-db:
+    image: mariadb:10.6
+    deploy:
+      restart_policy:
+        condition: on-failure
+    environment:
+      - MYSQL_ROOT_PASSWORD=admin
+    volumes:
+      - erpnext-db:/var/lib/mysql
+    networks:
+      - omnibus-network
+
+  erpnext-redis-queue:
+    image: redis:6.2-alpine
+    deploy:
+      restart_policy:
+        condition: on-failure
+    networks:
+      - omnibus-network
+
+  erpnext-redis-cache:
+    image: redis:6.2-alpine
+    deploy:
+      restart_policy:
+        condition: on-failure
+    networks:
+      - omnibus-network
+
+  erpnext-redis-socketio:
+    image: redis:6.2-alpine
+    deploy:
+      restart_policy:
+        condition: on-failure
+    networks:
+      - omnibus-network
+
+  # Paperless-ngx
+  paperless-broker:
+    image: redis:7
+    restart: unless-stopped
+    networks:
+      - omnibus-network
+
+  paperless-db:
+    image: postgres:15
+    restart: unless-stopped
+    volumes:
+      - paperless-dbdata:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_DB=${PAPERLESS_DB_NAME}
+      - POSTGRES_USER=${PAPERLESS_DB_USER}
+      - POSTGRES_PASSWORD=${PAPERLESS_DB_PASS}
+    networks:
+      - omnibus-network
+
+  paperless-webserver:
+    image: ghcr.io/paperless-ngx/paperless-ngx:latest
+    restart: unless-stopped
+    depends_on:
+      - paperless-db
+      - paperless-broker
+    ports:
+      - "8001:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    volumes:
+      - paperless-data:/usr/src/paperless/data
+      - paperless-media:/usr/src/paperless/media
+      - ./paperless-export:/usr/src/paperless/export
+      - ./paperless-consume:/usr/src/paperless/consume
+    env_file: .paperless.env
+    environment:
+      - PAPERLESS_REDIS=redis://paperless-broker:6379
+      - PAPERLESS_DBENGINE=postgresql
+      - PAPERLESS_DBHOST=paperless-db
+      - PAPERLESS_DBPORT=5432
+      - PAPERLESS_DBNAME=${PAPERLESS_DB_NAME}
+      - PAPERLESS_DBUSER=${PAPERLESS_DB_USER}
+      - PAPERLESS_DBPASS=${PAPERLESS_DB_PASS}
+    networks:
+      - omnibus-network
+
+  # Rocket.Chat
+  rocketchat:
+    image: registry.rocket.chat/rocketchat/rocket.chat:latest
+    command: >
+      bash -c
+        "for i in `seq 1 30`; do
+          node main.js &&
+          s=$$? && break || s=$$?; 
+          echo "Tried to start Rocket.Chat $$i times. Waiting 5 secs...";
+          sleep 5;
+        done; (exit $$s)"
+    restart: unless-stopped
+    volumes:
+      - rocketchat-uploads:/app/uploads
+    environment:
+      - PORT=3000
+      - ROOT_URL=http://localhost:3000
+      - MONGO_URL=mongodb://rocketchat-db:27017/rocketchat
+      - MONGO_OPLOG_URL=mongodb://rocketchat-db:27017/local
+    depends_on:
+      - rocketchat-db
+    ports:
+      - "3000:3000"
+    networks:
+      - omnibus-network
+
+  rocketchat-db:
+    image: mongo:6.0
+    restart: unless-stopped
+    volumes:
+     - rocketchat-db:/data/db
+     - rocketchat-dump:/dump
+    command: mongod --oplogSize 128 --replSet rs0 --storageEngine=wiredTiger
+    networks:
+      - omnibus-network
+
+  rocketchat-mongo-init-replica:
+    image: mongo:6.0
+    command: >
+      bash -c
+        "for i in `seq 1 30`; do
+          mongo rocketchat-db/rocketchat --eval 
+            rs.initiate({
+              _id: 'rs0',
+              members: [ { _id: 0, host: 'rocketchat-db:27017' } ]
+            })
+           &&
+          s=$$? && break || s=$$?; 
+          echo "Tried to initiate Mongo replica set $$i times. Waiting 5 secs...";
+          sleep 5;
+        done; (exit $$s)"
+    depends_on:
+      - rocketchat-db
+    networks:
+      - omnibus-network
+
+  # Nextcloud
+  nextcloud-proxy:
+    image: caddy:latest
+    container_name: nextcloud-proxy
+    restart: unless-stopped
+    ports:
+      - "8083:80"
+      - "8443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    networks:
+      - omnibus-network
+    depends_on:
+      - nextcloud-app
+
+  nextcloud-app:
+    image: nextcloud:fpm
+    container_name: nextcloud-app
+    restart: unless-stopped
+    volumes:
+      - nextcloud_data:/var/www/html
+    environment:
+      - POSTGRES_HOST=nextcloud-db
+      - POSTGRES_DB=nextcloud
+      - POSTGRES_USER=nextcloud
+      - POSTGRES_PASSWORD_FILE=/run/secrets/postgres_password
+      - REDIS_HOST=nextcloud-redis
+      - NEXTCLOUD_TRUSTED_DOMAINS=localhost:8083 # Adjusted for local access
+      - NEXTCLOUD_ADMIN_USER=admin
+      - NEXTCLOUD_ADMIN_PASSWORD_FILE=/run/secrets/nextcloud_admin_password
+    secrets:
+      - postgres_password
+      - nextcloud_admin_password
+    networks:
+      - omnibus-network
+    depends_on:
+      - nextcloud-db
+      - nextcloud-redis
+
+  nextcloud-db:
+    image: postgres:16
+    container_name: nextcloud-db
+    restart: unless-stopped
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    environment:
+      - POSTGRES_DB=nextcloud
+      - POSTGRES_USER=nextcloud
+      - POSTGRES_PASSWORD_FILE=/run/secrets/postgres_password
+    secrets:
+      - postgres_password
+    networks:
+      - omnibus-network
+
+  nextcloud-redis:
+    image: redis:alpine
+    container_name: nextcloud-redis
+    restart: unless-stopped
+    networks:
+      - omnibus-network
+
+volumes:
+  erpnext-sites:
+  erpnext-assets:
+  erpnext-db:
+  paperless-data:
+  paperless-media:
+  paperless-dbdata:
+  rocketchat-uploads:
+  rocketchat-db:
+  rocketchat-dump:
+  nextcloud_data:
+  postgres_data:
+  caddy_data:
+  bussinessamnibus-webapp-db-data:
+
+networks:
+  omnibus-network:
+
+secrets:
+  postgres_password:
+    file: ./postgres_password.txt
+  nextcloud_admin_password:
+    file: ./admin_password.txt

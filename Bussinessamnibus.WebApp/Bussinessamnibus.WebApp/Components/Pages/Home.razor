@@ -1,6 +1,7 @@
 @page "/"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Home</PageTitle>
 
@@ -65,15 +66,15 @@
     private int recentDocumentsCount;
     private List<Bussinessamnibus.WebApp.Data.Models.Document> recentDocuments = new();
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        unreadMessages = DbContext.Messages.Find(x => !x.IsRead).ToList();
+        unreadMessages = await DbContext.Messages.Where(x => !x.IsRead).ToListAsync();
         unreadMessagesCount = unreadMessages.Count;
 
-        upcomingEvents = DbContext.CalendarEvents.Find(x => x.Start > System.DateTime.Now).ToList();
+        upcomingEvents = await DbContext.CalendarEvents.Where(x => x.Start > DateTime.UtcNow).ToListAsync();
         upcomingEventsCount = upcomingEvents.Count;
 
-        recentDocuments = DbContext.Documents.Find(x => x.ModifiedAt > System.DateTime.Now.AddDays(-7)).ToList();
+        recentDocuments = await DbContext.Documents.Where(x => x.ModifiedAt > DateTime.UtcNow.AddDays(-7)).ToListAsync();
         recentDocumentsCount = recentDocuments.Count;
     }
 }

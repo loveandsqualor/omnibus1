@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/projectbundle/Bussinessamnibus.WebApp.bundle.scp.css",
+      "PackagePath": "staticwebassets/Bussinessamnibus.WebApp.bundle.scp.css"
+    },
+    {
+      "Id": "/app/Bussinessamnibus.WebApp/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/app/Bussinessamnibus.WebApp/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/app/Bussinessamnibus.WebApp/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/app/Bussinessamnibus.WebApp/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Bussinessamnibus.WebApp.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Bussinessamnibus.WebApp.props",
+      "PackagePath": "build\\Bussinessamnibus.WebApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Bussinessamnibus.WebApp.props",
+      "PackagePath": "buildMultiTargeting\\Bussinessamnibus.WebApp.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Bussinessamnibus.WebApp.props",
+      "PackagePath": "buildTransitive\\Bussinessamnibus.WebApp.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

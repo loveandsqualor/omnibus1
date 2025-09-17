@@ -1,7 +1,8 @@
 @page "/crm/contacts/add"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Add Contact</PageTitle>
 
@@ -50,14 +51,15 @@
     private Contact contact = new();
     private List<Company> companies = new();
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        companies = DbContext.Companies.FindAll().ToList();
+        companies = await DbContext.Companies.ToListAsync();
     }
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
-        DbContext.Contacts.Insert(contact);
+        DbContext.Contacts.Add(contact);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/crm/contacts");
     }
 }

@@ -1,7 +1,8 @@
 @page "/crm/companies/edit/{Id:int}"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
+@using Microsoft.EntityFrameworkCore;
 
 <PageTitle>Edit Company</PageTitle>
 
@@ -44,14 +45,15 @@ else
 
     private Company company;
 
-    protected override void OnInitialized()
+    protected override async Task OnInitializedAsync()
     {
-        company = DbContext.Companies.FindById(Id);
+        company = await DbContext.Companies.FindAsync(Id);
     }
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
         DbContext.Companies.Update(company);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/crm/companies");
     }
 }

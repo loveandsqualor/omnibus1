@@ -1,0 +1,412 @@
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.AssemblyReference.cache
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfoInputs.cache
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfo.cs
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.CoreCompileInputs.cache
+/app/obj/Debug/net8.0/Bussinessamnibus.WebApp.MvcApplicationPartsAssemblyInfo.cache
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.AssemblyReference.cache
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfoInputs.cache
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfo.cs
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.CoreCompileInputs.cache
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.MvcApplicationPartsAssemblyInfo.cache
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.staticwebassets.runtime.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.Development.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.runtimeconfig.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugProxy.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.Scripting.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.FileFormats.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.NET.WebAssembly.Webcil.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.SymbolStore.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Newtonsoft.Json.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.staticwebassets.runtime.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.deps.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.runtimeconfig.json
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Humanizer.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Authorization.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Forms.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Web.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Metadata.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Binder.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.WebAssembly.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Mono.TextTemplating.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.CodeDom.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Convention.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Hosting.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Runtime.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.dll
+/src/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.pdb
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.build.json
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.development.json
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.Bussinessamnibus.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.build.Bussinessamnibus.WebApp.props
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Bussinessamnibus.WebApp.props
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Bussinessamnibus.WebApp.props
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.pack.json
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/MainLayout.razor.rz.scp.css
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/NavMenu.razor.rz.scp.css
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/bundle/Bussinessamnibus.WebApp.styles.css
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/projectbundle/Bussinessamnibus.WebApp.bundle.scp.css
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussines.DBB126FD.Up2Date
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/refint/Bussinessamnibus.WebApp.dll
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.genruntimeconfig.cache
+/src/Bussinessamnibus.WebApp/obj/Debug/net8.0/ref/Bussinessamnibus.WebApp.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.runtimeconfig.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugProxy.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.Scripting.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.FileFormats.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.NET.WebAssembly.Webcil.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.SymbolStore.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Newtonsoft.Json.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.staticwebassets.runtime.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.Development.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.staticwebassets.runtime.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.deps.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.runtimeconfig.json
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Humanizer.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Authorization.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Forms.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Web.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Metadata.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Binder.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.WebAssembly.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Mono.TextTemplating.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.CodeDom.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Convention.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Hosting.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Runtime.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.dll
+/app/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.pdb
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.AssemblyReference.cache
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfoInputs.cache
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfo.cs
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.CoreCompileInputs.cache
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.MvcApplicationPartsAssemblyInfo.cache
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.build.json
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.development.json
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.Bussinessamnibus.WebApp.Microsoft.AspNetCore.StaticWebAssets.props
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.build.Bussinessamnibus.WebApp.props
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Bussinessamnibus.WebApp.props
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Bussinessamnibus.WebApp.props
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.pack.json
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/MainLayout.razor.rz.scp.css
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/NavMenu.razor.rz.scp.css
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/bundle/Bussinessamnibus.WebApp.styles.css
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/projectbundle/Bussinessamnibus.WebApp.bundle.scp.css
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussines.DBB126FD.Up2Date
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/refint/Bussinessamnibus.WebApp.dll
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.genruntimeconfig.cache
+/app/Bussinessamnibus.WebApp/obj/Debug/net8.0/ref/Bussinessamnibus.WebApp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/refint/Bussinessamnibus.WebApp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugHost.runtimeconfig.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/BrowserDebugProxy.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.CSharp.Scripting.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.CodeAnalysis.Scripting.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.FileFormats.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.NET.WebAssembly.Webcil.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Microsoft.SymbolStore.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/BlazorDebugProxy/Newtonsoft.Json.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.staticwebassets.runtime.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.staticwebassets.endpoints.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.Development.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/appsettings.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.staticwebassets.runtime.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.staticwebassets.endpoints.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.deps.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.runtimeconfig.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.pdb
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Humanizer.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Authorization.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Forms.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.Web.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Components.WebAssembly.Server.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.AspNetCore.Metadata.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Binder.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Microsoft.JSInterop.WebAssembly.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Mono.TextTemplating.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.CodeDom.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Convention.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Hosting.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.Runtime.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/bin/Debug/net8.0/Bussinessamnibus.WebApp.Client.pdb
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.AssemblyReference.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/rpswa.dswa.cache.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfoInputs.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.AssemblyInfo.cs
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.csproj.CoreCompileInputs.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.MvcApplicationPartsAssemblyInfo.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.sourcelink.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/rjimswa.dswa.cache.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/MainLayout.razor.rz.scp.css
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/Components/Layout/NavMenu.razor.rz.scp.css
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/bundle/Bussinessamnibus.WebApp.styles.css
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/scopedcss/projectbundle/Bussinessamnibus.WebApp.bundle.scp.css
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.build.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.build.json.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.development.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussines.DBB126FD.Up2Date
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/Bussinessamnibus.WebApp.genruntimeconfig.cache
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/obj/Debug/net8.0/ref/Bussinessamnibus.WebApp.dll

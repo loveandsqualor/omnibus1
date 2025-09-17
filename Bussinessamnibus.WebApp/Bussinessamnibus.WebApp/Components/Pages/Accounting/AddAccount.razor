@@ -1,5 +1,5 @@
 @page "/accounting/chart-of-accounts/add"
-@inject Bussinessamnibus.WebApp.Data.LiteDbContext DbContext
+@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
 @inject NavigationManager NavigationManager
 @using Bussinessamnibus.WebApp.Data.Models
 
@@ -40,9 +40,10 @@
 @code {
     private Account account = new();
 
-    private void HandleValidSubmit()
+    private async Task HandleValidSubmit()
     {
-        DbContext.Accounts.Insert(account);
+        DbContext.Accounts.Add(account);
+        await DbContext.SaveChangesAsync();
         NavigationManager.NavigateTo("/accounting/chart-of-accounts");
     }
 }

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "3bAqML0R0EI=",
+  "dgSpecHash": "iyMk/XoLwxM=",
   "success": true,
   "projectFilePath": "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
   "expectedPackageFiles": [
@@ -28,7 +28,7 @@
     "/Users/monikajane/.nuget/packages/microsoft.jsinterop/8.0.20/microsoft.jsinterop.8.0.20.nupkg.sha512",
     "/Users/monikajane/.nuget/packages/microsoft.jsinterop.webassembly/8.0.20/microsoft.jsinterop.webassembly.8.0.20.nupkg.sha512",
     "/Users/monikajane/.nuget/packages/microsoft.net.illink.tasks/8.0.20/microsoft.net.illink.tasks.8.0.20.nupkg.sha512",
-    "/Users/monikajane/.nuget/packages/microsoft.net.sdk.webassembly.pack/8.0.20/microsoft.net.sdk.webassembly.pack.8.0.20.nupkg.sha512",
+    "/Users/monikajane/.nuget/packages/microsoft.net.sdk.webassembly.pack/9.0.9/microsoft.net.sdk.webassembly.pack.9.0.9.nupkg.sha512",
     "/Users/monikajane/.nuget/packages/system.io.pipelines/8.0.0/system.io.pipelines.8.0.0.nupkg.sha512",
     "/Users/monikajane/.nuget/packages/microsoft.netcore.app.runtime.mono.browser-wasm/8.0.20/microsoft.netcore.app.runtime.mono.browser-wasm.8.0.20.nupkg.sha512"
   ],
