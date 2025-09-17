@@ -41,5 +41,6 @@ app.MapRazorComponents<App>()
     .AddAdditionalAssemblies(typeof(Bussinessamnibus.WebApp.Client._Imports).Assembly);
 
 app.MapHub<NotificationHub>("/notificationHub");
+app.MapHub<ChatHub>("/chatHub");
 
 app.Run();

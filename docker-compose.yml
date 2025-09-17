@@ -33,6 +33,9 @@ services:
     deploy:
       restart_policy:
         condition: on-failure
+      resources:
+        limits:
+          memory: 2g
     ports:
       - "8082:8080"
     volumes:
@@ -57,9 +60,9 @@ services:
         bench set-config -g redis_socketio $$REDIS_SOCKETIO
     environment:
       - DB_HOST=erpnext-db
-      - REDIS_CACHE=erpnext-redis-cache:6379
-      - REDIS_QUEUE=erpnext-redis-queue:6379
-      - REDIS_SOCKETIO=erpnext-redis-socketio:6379
+      - REDIS_CACHE=redis://erpnext-redis-cache:6379
+      - REDIS_QUEUE=redis://erpnext-redis-queue:6379
+      - REDIS_SOCKETIO=redis://erpnext-redis-socketio:6379
     volumes:
       - erpnext-sites:/home/frappe/frappe-bench/sites
       - erpnext-assets:/home/frappe/frappe-bench/sites/assets
@@ -80,6 +83,10 @@ services:
       - |
         # wait for database to be ready
         wait-for-it -t 0 erpnext-db:3306
+        # Explicitly set Redis configurations for bench
+        bench set-config -g redis_cache redis://erpnext-redis-cache:6379
+        bench set-config -g redis_queue redis://erpnext-redis-queue:6379
+        bench set-config -g redis_socketio redis://erpnext-redis-socketio:6379
         # create a new site
         bench new-site --no-mariadb-socket --admin-password=admin --db-root-password=admin --install-app erpnext --set-default frontend
     networks:
@@ -173,14 +180,6 @@ services:
   # Rocket.Chat
   rocketchat:
     image: registry.rocket.chat/rocketchat/rocket.chat:latest
-    command: >
-      bash -c
-        "for i in `seq 1 30`; do
-          node main.js &&
-          s=$$? && break || s=$$?; 
-          echo "Tried to start Rocket.Chat $$i times. Waiting 5 secs...";
-          sleep 5;
-        done; (exit $$s)"
     restart: unless-stopped
     volumes:
       - rocketchat-uploads:/app/uploads

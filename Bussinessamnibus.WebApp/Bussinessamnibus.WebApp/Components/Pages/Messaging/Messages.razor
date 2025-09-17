@@ -1,7 +1,90 @@
 @page "/messages"
+@using Microsoft.AspNetCore.SignalR.Client
+@inject NavigationManager Navigation
 
 <PageTitle>Messages</PageTitle>
 
-<h1>Messages</h1>
+<h1>Chat</h1>
 
-<iframe src="http://localhost:3000" style="width: 100%; height: 80vh; border: none;"></iframe>
+<div class="form-group">
+    <label for="userInput">User:</label>
+    <input type="text" class="form-control" id="userInput" @bind="userInput" />
+</div>
+<div class="form-group">
+    <label for="messageInput">Message:</label>
+    <input type="text" class="form-control" id="messageInput" @bind="messageInput" @onkeyup="HandleInput" />
+</div>
+<button class="btn btn-primary" @onclick="Send" disabled="@(!IsConnected)">Send</button>
+
+<hr>
+
+<ul id="messagesList">
+    @foreach (var message in messages)
+    {
+        <li><b>@message.User</b>: @message.Text</li>
+    }
+</ul>
+
+@code {
+    private HubConnection? hubConnection;
+    private List<ChatMessage> messages = new List<ChatMessage>();
+    private string userInput = "";
+    private string messageInput = "";
+    private string connectionError = "";
+
+    protected override async Task OnInitializedAsync()
+    {
+        hubConnection = new HubConnectionBuilder()
+            .WithUrl(Navigation.ToAbsoluteUri("/chatHub"))
+            .Build();
+
+        hubConnection.On<string, string>("ReceiveMessage", (user, message) =>
+        {
+            messages.Add(new ChatMessage { User = user, Text = message });
+            StateHasChanged();
+        });
+
+        try
+        {
+            await hubConnection.StartAsync();
+        }
+        catch (Exception ex)
+        {
+            connectionError = $"Error connecting to SignalR: {ex.Message}";
+            Console.WriteLine(connectionError); // Log to browser console
+        }
+    }
+
+    private async Task Send()
+    {
+        if (hubConnection != null)
+        {
+            await hubConnection.SendAsync("SendMessage", userInput, messageInput);
+            messageInput = string.Empty;
+        }
+    }
+
+    private async Task HandleInput(KeyboardEventArgs e)
+    {
+        if (e.Key == "Enter")
+        {
+            await Send();
+        }
+    }
+
+    public bool IsConnected => hubConnection?.State == HubConnectionState.Connected;
+
+    public async ValueTask DisposeAsync()
+    {
+        if (hubConnection is not null)
+        {
+            await hubConnection.DisposeAsync();
+        }
+    }
+
+    public class ChatMessage
+    {
+        public string User { get; set; }
+        public string Text { get; set; }
+    }
+}
