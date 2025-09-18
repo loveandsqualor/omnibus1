@@ -24,10 +24,6 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9BcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AccountingDashboard.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FjY291bnRpbmdEYXNoYm9hcmQucmF6b3I=
-build_metadata.AdditionalFiles.CssScope = 
-
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AccountsPayable.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FjY291bnRzUGF5YWJsZS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
