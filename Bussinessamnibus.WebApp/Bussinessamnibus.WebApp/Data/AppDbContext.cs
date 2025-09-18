@@ -21,6 +21,18 @@ namespace Bussinessamnibus.WebApp.Data
         public DbSet<Message> Messages { get; set; }
         public DbSet<Document> Documents { get; set; }
 
+        public DbSet<LedgerAccount> LedgerAccounts { get; set; }
+        public DbSet<Payable> Payables { get; set; }
+        public DbSet<Receivable> Receivables { get; set; }
+        public DbSet<Tax> Taxes { get; set; }
+        public DbSet<Budget> Budgets { get; set; }
+        public DbSet<Payroll> Payrolls { get; set; }
+        public DbSet<Expense> Expenses { get; set; }
+        public DbSet<BankTransaction> BankTransactions { get; set; }
+        public DbSet<BankReconciliation> BankReconciliations { get; set; }
+        public DbSet<Item> Items { get; set; }
+        public DbSet<Warehouse> Warehouses { get; set; }
+
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             // Configure primary keys if not already done by convention

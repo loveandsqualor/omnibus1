@@ -3077,9 +3077,6 @@
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/nfmo84lfo0-tptq2av103.gz
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/efr3efij0n-lfu7j35m59.gz
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/wi8v1lb9j9-oyz0vx2fzb.gz
-/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/coffvdqwg4-08pmxaksup.gz
-/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/9tlnnfl5as-kb5gh00yl4.gz
-/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/ja40lbznk8-q6xkga5uyu.gz
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/staticwebassets.build.json
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/staticwebassets.build.json.cache
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/staticwebassets.development.json
@@ -3089,3 +3086,6 @@
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/refint/Bussinessamnibus.WebApp.Client.dll
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/Bussinessamnibus.WebApp.Client.pdb
 /Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/ref/Bussinessamnibus.WebApp.Client.dll
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/coffvdqwg4-fi5vaziu31.gz
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/9tlnnfl5as-udwfpe5j9i.gz
+/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/Debug/net8.0/compressed/ja40lbznk8-z56759cxhe.gz

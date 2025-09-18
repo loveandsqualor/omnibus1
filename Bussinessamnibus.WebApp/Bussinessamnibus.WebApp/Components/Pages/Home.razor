@@ -1,7 +1,6 @@
 @page "/"
-@inject Bussinessamnibus.WebApp.Data.AppDbContext DbContext
-@using Bussinessamnibus.WebApp.Data.Models
-@using Microsoft.EntityFrameworkCore;
+@using Bussinessamnibus.WebApp.Modules
+@inject IDashboardService DashboardService
 
 <PageTitle>Home</PageTitle>
 
@@ -16,7 +15,7 @@
             <div class="card-body">
                 <p>You have @unreadMessagesCount unread messages.</p>
                 <ul>
-                    @foreach (var message in unreadMessages.Take(5))
+                    @foreach (var message in unreadMessages)
                     {
                         <li>@message.Subject</li>
                     }
@@ -32,7 +31,7 @@
             <div class="card-body">
                 <p>You have @upcomingEventsCount upcoming events.</p>
                 <ul>
-                    @foreach (var ev in upcomingEvents.Take(5))
+                    @foreach (var ev in upcomingEvents)
                     {
                         <li>@ev.Title - @ev.Start.ToString("g")</li>
                     }
@@ -48,7 +47,7 @@
             <div class="card-body">
                 <p>@recentDocumentsCount documents edited recently.</p>
                 <ul>
-                    @foreach (var doc in recentDocuments.Take(5))
+                    @foreach (var doc in recentDocuments)
                     {
                         <li>@doc.Name - @doc.ModifiedAt.ToString("g")</li>
                     }
@@ -68,13 +67,11 @@
 
     protected override async Task OnInitializedAsync()
     {
-        unreadMessages = await DbContext.Messages.Where(x => !x.IsRead).ToListAsync();
-        unreadMessagesCount = unreadMessages.Count;
-
-        upcomingEvents = await DbContext.CalendarEvents.Where(x => x.Start > DateTime.UtcNow).ToListAsync();
-        upcomingEventsCount = upcomingEvents.Count;
-
-        recentDocuments = await DbContext.Documents.Where(x => x.ModifiedAt > DateTime.UtcNow.AddDays(-7)).ToListAsync();
-        recentDocumentsCount = recentDocuments.Count;
+        unreadMessagesCount = await DashboardService.GetUnreadMessagesCountAsync();
+        unreadMessages = await DashboardService.GetUnreadMessagesAsync();
+        upcomingEventsCount = await DashboardService.GetUpcomingEventsCountAsync();
+        upcomingEvents = await DashboardService.GetUpcomingEventsAsync();
+        recentDocumentsCount = await DashboardService.GetRecentDocumentsCountAsync();
+        recentDocuments = await DashboardService.GetRecentDocumentsAsync();
     }
 }

@@ -1,0 +1,74 @@
+@page "/accounting/inventory/add"
+
+@inject Bussinessamnibus.WebApp.Modules.Erp.InventoryService InventoryService
+@inject NavigationManager NavigationManager
+
+<h3>Add New Item</h3>
+
+<EditForm Model="@newItem" OnValidSubmit="HandleValidSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary />
+
+    <div class="mb-3">
+        <label for="name" class="form-label">Name</label>
+        <InputText id="name" @bind-Value="newItem.Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <InputTextArea id="description" @bind-Value="newItem.Description" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="sku" class="form-label">SKU</label>
+        <InputText id="sku" @bind-Value="newItem.SKU" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="quantity" class="form-label">Quantity</label>
+        <InputNumber id="quantity" @bind-Value="newItem.Quantity" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="price" class="form-label">Price</label>
+        <InputNumber id="price" @bind-Value="newItem.Price" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label for="warehouse" class="form-label">Warehouse</label>
+        <InputSelect id="warehouse" @bind-Value="newItem.WarehouseId" class="form-select">
+            <option value="">Select a warehouse...</option>
+            @if (warehouses != null)
+            {
+                @foreach (var warehouse in warehouses)
+                {
+                    <option value="@warehouse.Id">@warehouse.Name</option>
+                }
+            }
+        </InputSelect>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+    <button type="button" class="btn btn-secondary" @onclick="Cancel">Cancel</button>
+</EditForm>
+
+@code {
+    private Bussinessamnibus.WebApp.Data.Models.Item newItem = new();
+    private List<Bussinessamnibus.WebApp.Data.Models.Warehouse> warehouses;
+
+    protected override async Task OnInitializedAsync()
+    {
+        warehouses = await InventoryService.GetWarehousesAsync();
+    }
+
+    private async Task HandleValidSubmit()
+    {
+        await InventoryService.AddItemAsync(newItem);
+        NavigationManager.NavigateTo("/accounting/inventory");
+    }
+
+    private void Cancel()
+    {
+        NavigationManager.NavigateTo("/accounting/inventory");
+    }
+}

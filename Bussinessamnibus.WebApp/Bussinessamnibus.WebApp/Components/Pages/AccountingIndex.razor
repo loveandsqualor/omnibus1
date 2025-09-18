@@ -1,0 +1,23 @@
+
+@page "/accounting"
+@rendermode InteractiveServer
+
+<div class="container-fluid">
+    <h1 class="mt-4">Accounting & ERP</h1>
+
+    <nav class="nav nav-tabs mt-4">
+        <a class="nav-item nav-link" href="/accounting/dashboard">Dashboard</a>
+        <a class="nav-item nav-link" href="/accounting/general-ledger">General Ledger</a>
+        <a class="nav-item nav-link" href="/accounting/accounts-payable">Accounts Payable</a>
+        <a class="nav-item nav-link" href="/accounting/accounts-receivable">Accounts Receivable</a>
+        <a class="nav-item nav-link" href="/accounting/banking">Banking</a>
+        <a class="nav-item nav-link" href="/accounting/inventory">Inventory (ERP)</a>
+        <a class="nav-item nav-link" href="/accounting/payroll">Payroll</a>
+    </nav>
+
+    <div class="mt-4">
+        @* This is where the content of the selected module will be rendered *@
+        @* We will replace this with a Router component later *@
+        <p>Select a module from the navigation above to get started.</p>
+    </div>
+</div>

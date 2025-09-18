@@ -58,7 +58,7 @@ else
     [Parameter]
     public int Id { get; set; }
 
-    private Contact contact;
+    private Contact contact = null!;
     private List<Company> companies = new();
 
     protected override async Task OnInitializedAsync()

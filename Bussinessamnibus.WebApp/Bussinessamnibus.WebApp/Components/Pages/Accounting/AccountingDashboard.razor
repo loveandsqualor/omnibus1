@@ -1,11 +1,38 @@
-@page "/accounting"
+@page "/accounting/dashboard"
 
-<PageTitle>Accounting Dashboard</PageTitle>
+<ul class="nav nav-tabs">
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/general-ledger" Match="NavLinkMatch.All">General Ledger</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/accounts-payable">Accounts Payable</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/accounts-receivable">Accounts Receivable</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/banking">Banking</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/taxation">Taxation</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/budgeting">Budgeting</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/payroll">Payroll</NavLink>
+    </li>
+    <li class="nav-item">
+        <NavLink class="nav-link" href="accounting/financial-reports">Financial Reports</NavLink>
+    </li>
+</ul>
 
-<h1>Accounting Dashboard</h1>
-
-<p>Welcome to the Accounting module.</p>
-
-<div class="list-group">
-    <a href="/accounting/chart-of-accounts" class="list-group-item list-group-item-action">Chart of Accounts</a>
-</div>
+<Router AppAssembly="typeof(Program).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" />
+    </Found>
+    <NotFound>
+        <h1>Accounting Dashboard</h1>
+        <p>Welcome to the accounting dashboard.</p>
+    </NotFound>
+</Router>

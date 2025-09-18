@@ -76,6 +76,94 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.ToTable("Activities");
                 });
 
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.BankReconciliation", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<int>("BankAccountId")
+                        .HasColumnType("integer");
+
+                    b.Property<decimal>("StatementBalance")
+                        .HasColumnType("numeric");
+
+                    b.Property<DateTime>("StatementDate")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("BankAccountId");
+
+                    b.ToTable("BankReconciliations");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.BankTransaction", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("numeric");
+
+                    b.Property<int>("BankAccountId")
+                        .HasColumnType("integer");
+
+                    b.Property<int?>("BankReconciliationId")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("BankAccountId");
+
+                    b.HasIndex("BankReconciliationId");
+
+                    b.ToTable("BankTransactions");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Budget", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("numeric");
+
+                    b.Property<DateTime>("EndDate")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<int>("LedgerAccountId")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<DateTime>("StartDate")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("LedgerAccountId");
+
+                    b.ToTable("Budgets");
+                });
+
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.CalendarEvent", b =>
                 {
                     b.Property<int>("Id")
@@ -187,6 +275,75 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.ToTable("Documents");
                 });
 
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Expense", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("numeric");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("EmployeeId")
+                        .HasColumnType("integer");
+
+                    b.Property<bool>("Reimbursed")
+                        .HasColumnType("boolean");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("EmployeeId");
+
+                    b.ToTable("Expenses");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Item", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)");
+
+                    b.Property<decimal>("Price")
+                        .HasColumnType("decimal(18, 2)");
+
+                    b.Property<int>("Quantity")
+                        .HasColumnType("integer");
+
+                    b.Property<string>("SKU")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)");
+
+                    b.Property<int?>("WarehouseId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("WarehouseId");
+
+                    b.ToTable("Items");
+                });
+
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.JournalEntry", b =>
                 {
                     b.Property<int>("Id")
@@ -198,12 +355,42 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.Property<DateTime>("Date")
                         .HasColumnType("timestamp with time zone");
 
-                    b.Property<string>("Memo")
+                    b.Property<string>("Description")
+                        .IsRequired()
                         .HasColumnType("text");
 
                     b.HasKey("Id");
 
                     b.ToTable("JournalEntries");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.JournalEntryItem", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Credit")
+                        .HasColumnType("numeric");
+
+                    b.Property<decimal>("Debit")
+                        .HasColumnType("numeric");
+
+                    b.Property<int?>("JournalEntryId")
+                        .HasColumnType("integer");
+
+                    b.Property<int>("LedgerAccountId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("JournalEntryId");
+
+                    b.HasIndex("LedgerAccountId");
+
+                    b.ToTable("JournalEntryItem");
                 });
 
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Lead", b =>
@@ -235,6 +422,33 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Leads");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.LedgerAccount", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("AccountNumber")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<decimal>("Balance")
+                        .HasColumnType("numeric");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<int>("Type")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("LedgerAccounts");
                 });
 
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Message", b =>
@@ -303,6 +517,122 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.ToTable("Opportunities");
                 });
 
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Payable", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("numeric");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime>("DueDate")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<bool>("Paid")
+                        .HasColumnType("boolean");
+
+                    b.Property<int>("SupplierId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SupplierId");
+
+                    b.ToTable("Payables");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Payroll", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Deductions")
+                        .HasColumnType("numeric");
+
+                    b.Property<int>("EmployeeId")
+                        .HasColumnType("integer");
+
+                    b.Property<decimal>("GrossPay")
+                        .HasColumnType("numeric");
+
+                    b.Property<decimal>("NetPay")
+                        .HasColumnType("numeric");
+
+                    b.Property<DateTime>("PayPeriodEnd")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime>("PayPeriodStart")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<decimal>("Taxes")
+                        .HasColumnType("numeric");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("EmployeeId");
+
+                    b.ToTable("Payrolls");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Receivable", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<decimal>("Amount")
+                        .HasColumnType("numeric");
+
+                    b.Property<int>("CustomerId")
+                        .HasColumnType("integer");
+
+                    b.Property<DateTime>("Date")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<DateTime>("DueDate")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<bool>("Paid")
+                        .HasColumnType("boolean");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CustomerId");
+
+                    b.ToTable("Receivables");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Tax", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<decimal>("Rate")
+                        .HasColumnType("numeric");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Taxes");
+                });
+
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Transaction", b =>
                 {
                     b.Property<int>("Id")
@@ -320,16 +650,33 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.Property<decimal>("Debit")
                         .HasColumnType("numeric");
 
-                    b.Property<int?>("JournalEntryId")
-                        .HasColumnType("integer");
-
                     b.HasKey("Id");
 
                     b.HasIndex("AccountId");
 
-                    b.HasIndex("JournalEntryId");
-
                     b.ToTable("Transactions");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Warehouse", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Location")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(100)
+                        .HasColumnType("character varying(100)");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Warehouses");
                 });
 
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Activity", b =>
@@ -347,6 +694,43 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.Navigation("Contact");
                 });
 
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.BankReconciliation", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.LedgerAccount", "BankAccount")
+                        .WithMany()
+                        .HasForeignKey("BankAccountId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("BankAccount");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.BankTransaction", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.LedgerAccount", "BankAccount")
+                        .WithMany()
+                        .HasForeignKey("BankAccountId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.BankReconciliation", null)
+                        .WithMany("UnreconciledTransactions")
+                        .HasForeignKey("BankReconciliationId");
+
+                    b.Navigation("BankAccount");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Budget", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.LedgerAccount", "LedgerAccount")
+                        .WithMany()
+                        .HasForeignKey("LedgerAccountId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("LedgerAccount");
+                });
+
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Contact", b =>
                 {
                     b.HasOne("Bussinessamnibus.WebApp.Data.Models.Company", "Company")
@@ -354,6 +738,41 @@ namespace Bussinessamnibus.WebApp.Migrations
                         .HasForeignKey("CompanyId");
 
                     b.Navigation("Company");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Expense", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.Contact", "Employee")
+                        .WithMany()
+                        .HasForeignKey("EmployeeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Employee");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Item", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.Warehouse", "Warehouse")
+                        .WithMany("Items")
+                        .HasForeignKey("WarehouseId");
+
+                    b.Navigation("Warehouse");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.JournalEntryItem", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.JournalEntry", null)
+                        .WithMany("Items")
+                        .HasForeignKey("JournalEntryId");
+
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.LedgerAccount", "LedgerAccount")
+                        .WithMany()
+                        .HasForeignKey("LedgerAccountId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("LedgerAccount");
                 });
 
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Opportunity", b =>
@@ -371,6 +790,39 @@ namespace Bussinessamnibus.WebApp.Migrations
                     b.Navigation("Contact");
                 });
 
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Payable", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.Company", "Supplier")
+                        .WithMany()
+                        .HasForeignKey("SupplierId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Supplier");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Payroll", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.Contact", "Employee")
+                        .WithMany()
+                        .HasForeignKey("EmployeeId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Employee");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Receivable", b =>
+                {
+                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.Company", "Customer")
+                        .WithMany()
+                        .HasForeignKey("CustomerId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Customer");
+                });
+
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Transaction", b =>
                 {
                     b.HasOne("Bussinessamnibus.WebApp.Data.Models.Account", "Account")
@@ -379,16 +831,22 @@ namespace Bussinessamnibus.WebApp.Migrations
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 
-                    b.HasOne("Bussinessamnibus.WebApp.Data.Models.JournalEntry", null)
-                        .WithMany("Transactions")
-                        .HasForeignKey("JournalEntryId");
-
                     b.Navigation("Account");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.BankReconciliation", b =>
+                {
+                    b.Navigation("UnreconciledTransactions");
                 });
 
             modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.JournalEntry", b =>
                 {
-                    b.Navigation("Transactions");
+                    b.Navigation("Items");
+                });
+
+            modelBuilder.Entity("Bussinessamnibus.WebApp.Data.Models.Warehouse", b =>
+                {
+                    b.Navigation("Items");
                 });
 #pragma warning restore 612, 618
         }

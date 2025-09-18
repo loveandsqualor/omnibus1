@@ -43,7 +43,7 @@ else
     [Parameter]
     public int Id { get; set; }
 
-    private Company company;
+    private Company company = null!;
 
     protected override async Task OnInitializedAsync()
     {

@@ -1,0 +1,49 @@
+@using Bussinessamnibus.WebApp.Data.Models
+@using Bussinessamnibus.WebApp.Modules.Accounting
+@inject IBudgetingService BudgetingService
+
+<h1>Budgeting</h1>
+
+<a href="/accounting/add-budget">Add Budget</a>
+
+@if (budgets == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Ledger Account</th>
+                <th>Amount</th>
+                <th>Start Date</th>
+                <th>End Date</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var budget in budgets)
+            {
+                <tr>
+                    <td>@budget.Name</td>
+                    <td>@budget.LedgerAccount?.Name</td>
+                    <td>@budget.Amount</td>
+                    <td>@budget.StartDate.ToShortDateString()</td>
+                    <td>@budget.EndDate.ToShortDateString()</td>
+                    <td><a href="/accounting/budget/@budget.Id">Edit</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Budget> budgets = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        budgets = await BudgetingService.GetBudgetsAsync();
+    }
+}

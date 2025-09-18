@@ -1,0 +1,43 @@
+@using Bussinessamnibus.WebApp.Data.Models
+@using Bussinessamnibus.WebApp.Modules.Accounting
+@inject ITaxationService TaxationService
+
+<h1>Taxation</h1>
+
+<a href="/accounting/add-tax">Add Tax</a>
+
+@if (taxes == null)
+{
+    <p><em>Loading...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Rate</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var tax in taxes)
+            {
+                <tr>
+                    <td>@tax.Name</td>
+                    <td>@tax.Rate</td>
+                    <td><a href="/accounting/tax/@tax.Id">Edit</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Tax> taxes = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        taxes = await TaxationService.GetTaxesAsync();
+    }
+}

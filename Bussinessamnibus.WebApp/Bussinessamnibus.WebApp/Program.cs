@@ -2,6 +2,10 @@ using Bussinessamnibus.WebApp.Client.Pages;
 using Bussinessamnibus.WebApp.Components;
 using Bussinessamnibus.WebApp.Data;
 using Bussinessamnibus.WebApp.Hubs;
+using Bussinessamnibus.WebApp.Modules;
+using Bussinessamnibus.WebApp.Modules.Accounting;
+using Bussinessamnibus.WebApp.Modules.Erp;
+using Microsoft.AspNetCore.DataProtection;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -11,8 +15,21 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents()
     .AddInteractiveWebAssemblyComponents();
 
+builder.Services.AddDataProtection()
+    .PersistKeysToFileSystem(new DirectoryInfo("/root/.aspnet/DataProtection-Keys"));
+
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddScoped<IGeneralLedgerService, GeneralLedgerService>();
+builder.Services.AddScoped<IAccountsPayableService, AccountsPayableService>();
+builder.Services.AddScoped<IAccountsReceivableService, AccountsReceivableService>();
+builder.Services.AddScoped<IBankingService, BankingService>();
+builder.Services.AddScoped<ITaxationService, TaxationService>();
+builder.Services.AddScoped<IBudgetingService, BudgetingService>();
+builder.Services.AddScoped<IPayrollService, PayrollService>();
+builder.Services.AddScoped<IDashboardService, DashboardService>();
+builder.Services.AddScoped<InventoryService>();
 
 builder.Services.AddSignalR();
 

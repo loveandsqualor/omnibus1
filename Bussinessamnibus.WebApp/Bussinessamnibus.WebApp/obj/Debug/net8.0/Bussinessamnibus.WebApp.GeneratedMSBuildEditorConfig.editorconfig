@@ -28,16 +28,80 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FjY291bnRpbmdEYXNoYm9hcmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AccountsPayable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FjY291bnRzUGF5YWJsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AccountsReceivable.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FjY291bnRzUmVjZWl2YWJsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AddAccount.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FkZEFjY291bnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/AddItem.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0FkZEl0ZW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Banking.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0JhbmtpbmcucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Budgeting.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0J1ZGdldGluZy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/ChartOfAccounts.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0NoYXJ0T2ZBY2NvdW50cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Dashboard.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0Rhc2hib2FyZC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/EditAccount.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0VkaXRBY2NvdW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/EditItem.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0VkaXRJdGVtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/FinancialReports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0ZpbmFuY2lhbFJlcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/GeneralLedger.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0dlbmVyYWxMZWRnZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Inventory.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL0ludmVudG9yeS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Payroll.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL1BheXJvbGwucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Reports/BalanceSheet.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL1JlcG9ydHMvQmFsYW5jZVNoZWV0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Reports/CashFlow.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL1JlcG9ydHMvQ2FzaEZsb3cucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Reports/ProfitAndLoss.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL1JlcG9ydHMvUHJvZml0QW5kTG9zcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Accounting/Taxation.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nL1RheGF0aW9uLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/AccountingIndex.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9BY2NvdW50aW5nSW5kZXgucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Calendar/Calendar.razor]
@@ -74,10 +138,6 @@ build_metadata.AdditionalFiles.CssScope =
 
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Documents/Documents.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9Eb2N1bWVudHMvRG9jdW1lbnRzLnJhem9y
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Erp/ERP.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50cy9QYWdlcy9FcnAvRVJQLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp/Components/Pages/Error.razor]

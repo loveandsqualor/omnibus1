@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Bussinessamnibus.WebApp.Client")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67bef075f833a70591fe753567e6cf2198b21dac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+744920a4477b808996821cf3af3a5444aaf46626")]
 [assembly: System.Reflection.AssemblyProductAttribute("Bussinessamnibus.WebApp.Client")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Bussinessamnibus.WebApp.Client")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
