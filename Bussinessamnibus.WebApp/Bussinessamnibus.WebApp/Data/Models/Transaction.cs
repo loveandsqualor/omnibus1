@@ -7,5 +7,6 @@ namespace Bussinessamnibus.WebApp.Data.Models
         public Account? Account { get; set; }
         public decimal Debit { get; set; }
         public decimal Credit { get; set; }
+        public string? MetrcSaleId { get; set; }
     }
 }

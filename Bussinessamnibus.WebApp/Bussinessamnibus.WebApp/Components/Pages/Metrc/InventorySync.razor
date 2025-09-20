@@ -1,0 +1,27 @@
+@page "/metrc/inventory"
+@inject Bussinessamnibus.WebApp.Modules.Metrc.MetrcIntegrationService MetrcService
+
+<h3>Metrc Inventory Sync</h3>
+
+<button class="btn btn-primary" @onclick="SyncInventory">Sync with Metrc</button>
+
+<p>@statusMessage</p>
+
+@code {
+    private string statusMessage = "";
+
+    private async Task SyncInventory()
+    {
+        statusMessage = "Syncing...";
+        try
+        {
+            // The license number would typically come from user settings or config
+            await MetrcService.SyncInventoryAsync("YOUR_FACILITY_LICENSE_NUMBER");
+            statusMessage = "Sync completed successfully!";
+        }
+        catch (Exception ex)
+        {
+            statusMessage = $"Sync failed: {ex.Message}";
+        }
+    }
+}

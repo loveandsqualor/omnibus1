@@ -1,0 +1,27 @@
+@page "/metrc/sales"
+@inject Bussinessamnibus.WebApp.Modules.Metrc.MetrcIntegrationService MetrcService
+
+<h3>Metrc Sales Reporting</h3>
+
+<button class="btn btn-primary" @onclick="ReportSales">Report Today's Sales</button>
+
+<p>@statusMessage</p>
+
+@code {
+    private string statusMessage = "";
+
+    private async Task ReportSales()
+    {
+        statusMessage = "Reporting sales...";
+        try
+        {
+            // The license number would typically come from user settings or config
+            await MetrcService.ReportSalesAsync("YOUR_FACILITY_LICENSE_NUMBER", DateTime.Today);
+            statusMessage = "Sales reported successfully!";
+        }
+        catch (Exception ex)
+        {
+            statusMessage = $"Reporting failed: {ex.Message}";
+        }
+    }
+}

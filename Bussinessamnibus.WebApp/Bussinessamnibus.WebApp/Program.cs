@@ -5,6 +5,7 @@ using Bussinessamnibus.WebApp.Hubs;
 using Bussinessamnibus.WebApp.Modules;
 using Bussinessamnibus.WebApp.Modules.Accounting;
 using Bussinessamnibus.WebApp.Modules.Erp;
+using Bussinessamnibus.WebApp.Modules.Metrc;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.EntityFrameworkCore;
 
@@ -30,6 +31,15 @@ builder.Services.AddScoped<IBudgetingService, BudgetingService>();
 builder.Services.AddScoped<IPayrollService, PayrollService>();
 builder.Services.AddScoped<IDashboardService, DashboardService>();
 builder.Services.AddScoped<InventoryService>();
+
+// Metrc Integration Services
+builder.Services.AddHttpClient<MetrcApiClient>(client =>
+{
+    var metrcConfig = builder.Configuration.GetSection("Metrc");
+    client.BaseAddress = new Uri(metrcConfig["ApiUrl"]);
+});
+builder.Services.AddScoped<MetrcIntegrationService>();
+builder.Services.AddHostedService<MetrcReportingService>();
 
 builder.Services.AddSignalR();
 

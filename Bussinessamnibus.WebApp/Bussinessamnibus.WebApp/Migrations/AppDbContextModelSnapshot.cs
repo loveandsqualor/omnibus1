@@ -318,6 +318,10 @@ namespace Bussinessamnibus.WebApp.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<string>("MetrcPackageTag")
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)");
+
                     b.Property<string>("Name")
                         .IsRequired()
                         .HasMaxLength(100)
@@ -649,6 +653,9 @@ namespace Bussinessamnibus.WebApp.Migrations
 
                     b.Property<decimal>("Debit")
                         .HasColumnType("numeric");
+
+                    b.Property<string>("MetrcSaleId")
+                        .HasColumnType("text");
 
                     b.HasKey("Id");
 

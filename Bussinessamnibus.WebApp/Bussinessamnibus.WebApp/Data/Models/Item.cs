@@ -26,6 +26,9 @@ namespace Bussinessamnibus.WebApp.Data.Models
         [Column(TypeName = "decimal(18, 2)")]
         public decimal Price { get; set; }
 
+        [StringLength(50)]
+        public string? MetrcPackageTag { get; set; }
+
         public int? WarehouseId { get; set; }
 
         [ForeignKey("WarehouseId")]
