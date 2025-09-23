@@ -6,6 +6,7 @@ using Bussinessamnibus.WebApp.Modules;
 using Bussinessamnibus.WebApp.Modules.Accounting;
 using Bussinessamnibus.WebApp.Modules.Erp;
 using Microsoft.AspNetCore.DataProtection;
+using Microsoft.AspNetCore.DataProtection.Extensions;
 using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -15,8 +16,7 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents()
     .AddInteractiveWebAssemblyComponents();
 
-builder.Services.AddDataProtection()
-    .PersistKeysToFileSystem(new DirectoryInfo("/root/.aspnet/DataProtection-Keys"));
+builder.Services.AddDataProtection().SetApplicationName("Bussinessamnibus.WebApp").AddEphemeralDataProtection();
 
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj": {}
+    "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj": {}
   },
   "projects": {
-    "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj": {
+    "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
+        "projectUniqueName": "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
         "projectName": "Bussinessamnibus.WebApp.Client",
-        "projectPath": "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
+        "projectPath": "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
         "packagesPath": "/Users/monikajane/.nuget/packages/",
-        "outputPath": "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/",
+        "outputPath": "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/monikajane/.nuget/NuGet/NuGet.Config"

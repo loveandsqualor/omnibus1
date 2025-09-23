@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "iyMk/XoLwxM=",
+  "dgSpecHash": "G45kkK9pawQ=",
   "success": true,
-  "projectFilePath": "/Users/monikajane/Public/Drop Box/bussinessamnibus/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
+  "projectFilePath": "/Users/monikajane/Public/Drop Box/omnibus1/Bussinessamnibus.WebApp/Bussinessamnibus.WebApp.Client/Bussinessamnibus.WebApp.Client.csproj",
   "expectedPackageFiles": [
     "/Users/monikajane/.nuget/packages/microsoft.aspnetcore.authorization/8.0.20/microsoft.aspnetcore.authorization.8.0.20.nupkg.sha512",
     "/Users/monikajane/.nuget/packages/microsoft.aspnetcore.components/8.0.20/microsoft.aspnetcore.components.8.0.20.nupkg.sha512",
